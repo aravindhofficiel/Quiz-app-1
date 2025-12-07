@@ -1,0 +1,26 @@
+.results-container {
+  width: 90%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.results-table th, .results-table td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.results-table th {
+  background: #4a63e7;
+  color: white;
+}
+
+.results-table tr:nth-child(even) {
+  background: #f7f7f7;
+}

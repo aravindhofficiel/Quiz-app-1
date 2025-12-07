@@ -1,0 +1,156 @@
+/* wrapper */
+.cq-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f4f4f4;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+}
+
+/* card */
+.cq-card {
+  width: 760px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  border: 1px solid #e8e8e8;
+}
+
+.cq-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.cq-label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: #111;
+}
+
+.cq-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  font-size: 15px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #000;
+}
+
+.cq-textarea { height: 80px; resize: vertical; }
+
+.divider { height: 1px; background: #eee; margin: 18px 0; }
+
+/* questions header */
+.questions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.btn-add.q {
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* question box */
+.question-box {
+  border-radius: 10px;
+  border: 1px solid #eee;
+  padding: 16px;
+  background: #fafafa;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.question-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.btn-delete {
+  border: none;
+  background: #e44;
+  color: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* options */
+.options-list { margin-top: 8px; }
+
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.option-field {
+  flex: 1;
+}
+
+.radio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* small buttons */
+.btn-small {
+  background: #ddd;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* actions row */
+.actions-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn-secondary {
+  flex: 1;
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  flex: 1;
+  background: #22c55e; /* green */
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-primary:hover { background: #16a34a; }
+.btn-secondary:hover { background: #111; }

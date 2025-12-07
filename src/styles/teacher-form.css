@@ -1,0 +1,9 @@
+@import "./_theme.css";
+.t-form{max-width:900px;background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06);display:flex;flex-direction:column;gap:12px}
+.t-form label{font-weight:600;color:var(--text)}
+.t-form input,t-form textarea, .t-form textarea, .t-form select { padding:10px;border:1px solid var(--border);border-radius:6px;background:#fff }
+.tbtn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+.q-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.q-item{display:flex;gap:8px;padding:8px;border:1px solid var(--border);border-radius:8px;align-items:center}
+.q-item.active{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.04)}
+.q-snippet{font-size:13px;color:var(--muted)}

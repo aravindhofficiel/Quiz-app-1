@@ -1,0 +1,105 @@
+/* Page container */
+.admin-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Page title */
+.admin-title {
+  font-size: 30px;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* Cards */
+.admin-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  margin-bottom: 24px;
+}
+
+/* Section title */
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #334155;
+}
+
+/* Inputs */
+.admin-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #f8fafc;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.admin-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59,130,246,0.4);
+  outline: none;
+}
+
+/* Add button */
+.admin-btn {
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease;
+}
+
+.admin-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* User list rows */
+.user-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* User name */
+.user-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* User email */
+.user-email {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}

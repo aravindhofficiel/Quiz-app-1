@@ -1,0 +1,11 @@
+:root{
+  --bg: #ffffff;
+  --card: #f9f9f9;
+  --text: #000000;
+  --muted: #666666;
+  --accent: #000000; /* black buttons */
+  --accent-2: #222222;
+  --border: #e6e6e6;
+}
+body { background: var(--bg); color: var(--text); font-family: Inter, Roboto, Arial, sans-serif; }
+a { color: var(--accent); text-decoration: none; }

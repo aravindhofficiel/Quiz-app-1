@@ -1,0 +1,108 @@
+/* Page container */
+.teacher-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Title */
+.teacher-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* Card */
+.teacher-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Text inside card */
+.teacher-text {
+  color: #475569;
+  font-size: 16px;
+}
+
+/* Button */
+.teacher-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  background: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.teacher-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+.teacher-dashboard {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.teacher-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+/* Grid of cards */
+.teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.teacher-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.2s ease;
+}
+
+.teacher-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Card text */
+.teacher-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.teacher-card p {
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.teacher-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #111111;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.teacher-btn:hover {
+  background: #000000;
+  transform: translateY(-2px);
+}

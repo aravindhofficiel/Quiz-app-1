@@ -1,0 +1,8 @@
+@media (max-width: 768px) {
+  .container {
+    padding: 12px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}

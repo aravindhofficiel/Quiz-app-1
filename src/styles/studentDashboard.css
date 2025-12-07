@@ -1,0 +1,47 @@
+/* Page wrapper */
+.student-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Page title */
+.student-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* Card box */
+.student-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Text inside card */
+.student-text {
+  color: #475569;
+  font-size: 16px;
+}
+
+/* Button */
+.student-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  background: #10b981; /* green button */
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.student-btn:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
